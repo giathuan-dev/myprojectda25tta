@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <title>Tính tuổi của bạn</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="stylesheet" href="../css/style3.css">
+</head>
+<body>
+    <p id="name">Họ và Tên</p>
+    <p id="age">Tuổi</p>
+
+    <script>
+        let name,nam;
+         name = prompt(`Nhập tên: `);
+         nam = prompt(`Năm sinh: `);
+         window.alert(`Hello ${name}, năm nay tôi ${2026-nam} tuổi`);
+         document.getElementById(`name`).innerHTML =`${name}`;
+         document.getElementById(`age`).innerHTML =`${2026-nam}`;
+    </script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+/* Reset toàn bộ mặc định */
+*{
+    margin:0; /* Xóa khoảng cách bên ngoài */
+    padding:0; /* Xóa khoảng cách bên trong */
+    box-sizing:border-box; /* Tính kích thước dễ hơn */
+}
+
+/* Toàn bộ trang web */
+body{
+    height:100vh; /* Chiều cao full màn hình */
+    display:flex; /* Dùng flexbox */
+    justify-content:center; /* Căn ngang ra giữa */
+    align-items:center; /* Căn dọc ra giữa */
+    font-family:Arial, sans-serif; /* Font chữ */
+    background:linear-gradient(135deg,#c7fff6,#73ffde);/* Màu nền gradient */
+}
+.main-card{/* Khung chính */
+    width:1000px; /* Chiều rộng */
+    height:600px; /* Chiều cao */
+    background:#f3e8ff; /* Màu nền */
+    border-radius:30px; /* Bo góc */
+    padding:40px; /* Khoảng cách bên trong */
+    display:flex; /* Chia form và ảnh nằm ngang */
+    justify-content:space-between; /* Tách đều khoảng cách */
+    align-items:center; /* Căn giữa theo chiều dọc */
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.form-side{/* Phần form */
+    width:45%; /* Chiếm 45% khung */
+}
+
+.form-side h1{/* Tiêu đề */
+    text-align:center; /* Chữ ra giữa */
+    font-size:60px; /* Kích thước chữ */
+    color:#264875; /* Màu chữ */
+    margin-bottom:50px; /* Cách dưới */
+}
+
+.input-field{
+    position:relative; /* Để icon định vị */
+    margin-bottom:35px; /* Khoảng cách dưới */
+}
+.input-field label{
+    display:block; /* Chiếm nguyên hàng */
+    margin-bottom:10px; /* Cách input */
+    font-size:18px;
+    color:#444;
+}
+
+.input-field input{/* Ô nhập */
+    width:100%; /* Full chiều ngang */
+    padding:15px 45px 15px 10px;/* Trên phải dưới trái */
+    border:none; /* Xóa viền */
+    border-bottom:2px solid #5b9495;/* Chỉ giữ viền dưới */
+    background:transparent; /* Nền trong suốt */
+    outline:none; /* Xóa viền khi click */
+    font-size:18px;
+}
+.input-field i{
+    position:absolute;
+    right:10px; /* Cách phải */
+    top:48px; /* Đẩy xuống */
+    color:#42703d;
+    font-size:18px;
+}
+
+button{/* Nút button */
+    width:100%; /* Full chiều ngang */
+    padding:18px;
+    border:none;
+    border-radius:40px; /* Bo tròn */
+    background:#5d5f7d;
+    color:white;
+    font-size:28px;
+    margin-top:20px;
+    cursor:pointer; /* Hiện bàn tay */
+    transition:0.3s; /* Hiệu ứng mượt */
+}
+button:hover{
+    background:#454766;
+}
+.bottom-text{
+    text-align:center;
+    margin-top:25px;
+    color:#555;
+}
+.bottom-text a{
+    text-decoration:none; /* Xóa gạch chân */
+    color:#5a35ff;
+    font-weight:bold;
+}
+
+.image-side{/* Khung ảnh */
+    width:40%;
+    height:100%;
+}
+.image-side img{/* Ảnh */
+    width:100%;
+    height: 500px;px;
+    object-fit:cover; /* Ảnh không méo */
+    border-radius:25px; /* Bo góc ảnh */
+}
