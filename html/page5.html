@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device, initial-scale=1.0">
+        <link rel="stylesheet" href="../css/style5.css">
+        <title>Hóa Đơn Tính Tiền</title>
+    </head>
+    <body>
+        <div>
+            <table>
+                <caption>Hóa Đơn Tính Tiền </caption>
+                <tr>
+                    <th>STT</th>
+                    <th>Tên Hàng</th>
+                    <th>Số Lượng</th>
+                    <th>Đơn Giá</th>
+                    <th>Đvt</th>
+                    <th>Thành Tiền</th>
+                </tr>
+                <tr>
+                    <td>1</td>
+                    <td>Đừa</td>
+                    <td class ="soluong">7205</td>
+                    <td class ="vnd">120000</td>
+                    <td>Trục</td>
+                    <td class="kq">?</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Lúa</td>
+                    <td class="soluong">170</td>
+                    <td class="vnd">8200</td>
+                    <td>Tấn</td>
+                    <td class="kq">?</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Khoai</td>
+                    <td class="soluong">200</td>
+                    <td class="vnd">230000</td>
+                    <td>Tấn</td>
+                    <td class="kq">?</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Bí Ngô</td>
+                    <td class ="soluong">300</td>
+                    <td class="vnd">4000</td>
+                    <td>Thùng</td>
+                    <td class="kq">?</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Cam</td>
+                    <td class ="soluong">10</td>
+                    <td class="vnd">2000</td>
+                    <td>Thùng</td>
+                    <td class="kq">?</td>
+                </tr>
+                <tr>
+                    <td id="tong_tien" colspan ="5"> Tổng Tiền: </td>
+                    <td id="tongtien">?</td>
+                </tr>
+                <script>
+                    let tong = 0;
+                    const sl = document.getElementsByClassName("soluong");
+                    const vnd = document.getElementsByClassName("vnd");
+                    const kq = document.getElementsByClassName("kq");
+                    for( let i = 0; i < sl.length; i++){
+                    kq[i].innerHTML = Number (sl[i].innerHTML) * Number (vnd[i].innerHTML);
+                    tong += Number (kq[i].innerHTML);
+}
+                    document.getElementById("tongtien").innerHTML = tong;
+                </script>
+            </table> 
+        </div>
+    </body>
+</html>
