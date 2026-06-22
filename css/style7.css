@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    background: greenyellow;
+    margin: 40px auto 0;
+    max-width: 200px;
+    height: 50px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 10px;
+    box-shadow: 7px 5px 1px 4px black;
+}
+
+p{
+    font-family: "Times New Roman";
+    font-size: 20px;
+}
