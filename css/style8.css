@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 400px;
+    margin: 50px auto;
+}
+
+.box{
+    margin-bottom: 15px;
+}
+
+.form-control{
+    width: 100%;
+    padding: 8px;
+}
+
+.error{
+    color: red;
+    font-size: 13px;
+}
+
+.button{
+    padding: 10px 15px;
+}
