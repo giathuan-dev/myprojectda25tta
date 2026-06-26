@@ -1,0 +1,50 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #fafafa;
+    padding-top: 50px;
+}
+
+/* Khung ảnh chi tiết */
+.product-item img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border: 1px solid #e3e3e3;
+}
+
+/* Khung nội dung */
+.product-info {
+    padding-left: 20px;
+}
+
+#name {
+    font-size: 32px;
+    font-weight: 700;
+    color: #2b2b2b;
+    margin-bottom: 15px;
+}
+
+#price {
+    font-size: 24px;
+    color: #fff;
+    background-color: #dc3545;
+    padding: 6px 16px;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+#description {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+/* Nút hành động */
+.btn-action {
+    border-radius: 30px;
+    padding: 10px 25px;
+    font-weight: 600;
+    margin-right: 12px;
+}

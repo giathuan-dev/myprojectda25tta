@@ -1,0 +1,87 @@
+<!DOCTYPE HTML>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Trang sản phẩm</title>
+    <script src="../js/dataa.js"></script>
+    <link rel="stylesheet" href="../css/style9.css">
+    <style>
+        /* CSS cơ bản đảm bảo layout hiển thị đẹp mắt, không bị che khuất */
+        #productlist {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+            justify-content: center;
+        }
+        .product-card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+            width: 250px;
+            text-align: center;
+            background: #fff;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .product-card img {
+            max-width: 100%;
+            height: 200px;
+            object-fit: contain;
+            border-radius: 4px;
+        }
+        .product-price {
+            color: #dc3545;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        .btn-detail {
+            display: inline-block;
+            background-color: #007bff;
+            color: white;
+            padding: 8px 15px;
+            text-decoration: none;
+            border-radius: 15px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="productlist"></div>
+    <script>
+        // Lấy thẻ div chứa danh sách ngoài html
+        const container = document.getElementById("productlist");
+    
+        // Duyệt qua mảng dữ liệu trong dataa.js để tự vẽ giao diện
+        productlistt.forEach(obj => {
+            // Tạo khung bọc sản phẩm
+            const card = document.createElement("div");
+            card.className = "product-card";
+            // Tạo thẻ ảnh và đổ thuộc tính .image của v2
+            const img = document.createElement("img");
+            img.src = obj.image;
+            img.alt = obj.name;
+            // Tạo tiêu đề tên sản phẩm (.name)
+            const title = document.createElement("h3");
+            title.textContent = obj.name;
+            // Tạo khung hiển thị giá tiền (.price)
+            const price = document.createElement("div");
+            price.className = "product-price";
+            price.textContent = "Giá: " + obj.price;
+            // Tạo nút Xem chi tiết nối chuỗi định danh độg
+            const btn = document.createElement("a");
+            btn.className = "btn-detail";
+            btn.href = "chi-tiet.html?masp=" + obj.id; // truuefn id động đi để trang chi tiết nhận diện riêng biệt
+            btn.textContent = "Xem chi tiết";
+            // Gắn tất cả các thẻ con vào khung card
+            card.appendChild(img);
+            card.appendChild(title);
+            card.appendChild(price);
+            card.appendChild(btn);
+            // Đổ khung card vào vùng hiển thị chính trên trang web
+            container.appendChild(card);
+        });
+    </script>
+
+</body>
+</html>
